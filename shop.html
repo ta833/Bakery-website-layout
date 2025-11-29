@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bakery Shop Categories</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #fff;
+      font-family: Arial, sans-serif;
+    }
+      body { font-family: "Poppins", sans-serif; }
+        .top-bar { background: #fff4ec; padding: 6px 0; font-size: 15px; }
+        .search-box { border: 2px solid #e7c9a9; border-radius: 40px; padding: 5px 20px; width: 350px; }
+        .logo-circle {
+            width: 110px;
+            height: 110px;
+            border: 2px solid #c9a08a;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: 600;
+            color: #d8a17c;
+            margin-left: 40px;
+        }
+        nav ul li a { font-size: 18px; }
+        nav .active { color: #d8a17c !important; font-weight: 600; }
+        .hero-title { font-size: 40px; font-weight: 700; text-align: center; }
+        .hero-desc { font-size: 24px; margin-top: 20px; }
+
+
+    .hero img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .section-title {
+      font-size: 26px;
+      text-align: center;
+      margin: 25px 0;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: capitalize;
+    }
+
+    .filter-box {
+      background: #fff6f6;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #f3dada;
+    }
+
+    .filter-title {
+      font-weight: bold;
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+
+    .product-card {
+      border: 1px solid #eee;
+      padding: 10px;
+      border-radius: 10px;
+      background: #fff;
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .product-image {
+      width: 100%;
+      height: 160px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .wishlist-icon {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: #fff;
+      border-radius: 50%;
+      padding: 6px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .buy-btn {
+      background: #ff0066;
+      border: none;
+      width: 100%;
+      padding: 7px;
+      border-radius: 5px;
+      color: #fff;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+
+</head>
+<body>
+ <!-- TOP BAR -->
+    <div class="top-bar d-flex justify-content-between px-4">
+        <span>Free Deliver Above 999</span>
+        <span>Get 25%Off for first order</span>
+        <span>Call-123-456-789</span>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white py-3 shadow-sm">
+        <div class="container-fluid">
+            <div class="logo-circle">Bakery</div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <form class="mx-auto">
+                    <div class="search-box d-flex align-items-center">
+                        <input type="text" class="form-control border-0" placeholder="Search product" />
+                        <i class="bi bi-search fs-4"></i>
+                    </div>
+                </form>
+
+                <ul class="navbar-nav gap-4 mx-auto mt-3 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blogs.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-4 pe-4">
+                    <img src="https://i.pravatar.cc/50" class="rounded-circle" width="45" />
+                    <a href="heart.html"><i class="bi bi-heart fs-3"></i></a>
+                    <a href="cart.html"></a><i class="bi bi-cart fs-3"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+  <!-- TOP HERO IMAGE -->
+  <div class="hero">
+    <img src="shopimg1.jpg">
+  </div>
+
+  <h2 class="section-title">shop categories</h2>
+
+  <div class="container mb-5">
+    <div class="row">
+
+      <!-- FILTER COLUMN -->
+      <div class="col-lg-3 col-md-4 mb-4">
+        <div class="filter-box">
+
+          <p class="filter-title">Filter Options</p>
+
+          <!-- CATEGORY -->
+          <p class="fw-bold">Category</p>
+          <div>
+            <label><input type="checkbox"> Cakes</label><br>
+            <label><input type="checkbox"> Breads</label><br>
+            <label><input type="checkbox"> Cookies</label><br>
+            <label><input type="checkbox"> Sweets & Specialties</label>
+          </div>
+          <hr>
+
+          <!-- PRICE -->
+          <p class="fw-bold">Price</p>
+          <div>
+            <label><input type="radio" name="price"> $10 - $20</label><br>
+            <label><input type="radio" name="price"> $20 - $30</label><br>
+            <label><input type="radio" name="price"> $30 - $50</label>
+          </div>
+          <hr>
+
+          <!-- MAINTENANCE -->
+          <p class="fw-bold">Maintenance</p>
+          <div>
+            <label><input type="checkbox"> Low</label><br>
+            <label><input type="checkbox"> High</label><br>
+            <label><input type="checkbox"> Moderate</label>
+          </div>
+          <hr>
+
+          <!-- AVAILABILITY -->
+          <p class="fw-bold">Availability</p>
+          <div>
+            <label><input type="checkbox"> In Stock</label><br>
+            <label><input type="checkbox"> Out Of Stock</label>
+          </div>
+          <hr>
+
+          <!-- RATINGS -->
+          <p class="fw-bold">Ratings</p>
+          <div>
+            <label><input type="checkbox"> ★★★★★</label><br>
+            <label><input type="checkbox"> ★★★★☆</label><br>
+            <label><input type="checkbox"> ★★★☆☆</label>
+          </div>
+
+          <button class="btn btn-dark mt-3 w-100">Submit</button>
+
+        </div>
+      </div>
+
+      <!-- PRODUCT GRID -->
+      <div class="col-lg-9 col-md-8">
+        <div class="row g-4">
+
+          <!-- PRODUCT 1 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="product-card position-relative">
+              <img src="shoppastries.jpg" class="product-image">
+              <div class="wishlist-icon">♡</div>
+              <h6 class="mt-2">Pastries</h6>
+              <p>$145</p>
+              <button class="buy-btn">Buy Now</button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 2 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="product-card position-relative">
+              <img src="shopbirthdaycakes&butter.jpg" class="product-image">
+              <div class="wishlist-icon">♡</div>
+              <h6 class="mt-2">Bread & Cookies</h6>
+              <p>$129</p>
+              <button class="buy-btn">Buy Now</button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 3 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="product-card position-relative">
+              <img src="shopbirthdaycakes.jpg" class="product-image">
+              <div class="wishlist-icon">♡</div>
+              <h6 class="mt-2">Birthday Cakes</h6>
+              <p>$199</p>
+              <button class="buy-btn">Buy Now</button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 4 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="product-card position-relative">
+              <img src="shopbirthdaycakes.jpg" class="product-image">
+              <div class="wishlist-icon">♡</div>
+              <h6 class="mt-2">Cupcakes</h6>
+              <p>$119</p>
+              <button class="buy-btn">Buy Now</button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 5 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="product-card position-relative">
+              <img src="shopgiftboxes.jpg" class="product-image">
+              <div class="wishlist-icon">♡</div>
+              <h6 class="mt-2">Bakery Special Set</h6>
+              <p>$169</p>
+              <button class="buy-btn">Buy Now</button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 6 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="product-card position-relative">
+              <img src="shopimg1.jpg" class="product-image">
+              <div class="wishlist-icon">♡</div>
+              <h6 class="mt-2">Sweet Desserts</h6>
+              <p>$149</p>
+              <button class="buy-btn">Buy Now</button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 7 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="product-card position-relative">
+              <img src="shopglutton.jpg" class="product-image">
+              <div class="wishlist-icon">♡</div>
+              <h6 class="mt-2">Birthday Cake Candle</h6>
+              <p>$175</p>
+              <button class="buy-btn">Buy Now</button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 8 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="product-card position-relative">
+              <img src="shopmuffins.jpg" class="product-image">
+              <div class="wishlist-icon">♡</div>
+              <h6 class="mt-2">Crunchy Breads</h6>
+              <p>$89</p>
+              <button class="buy-btn">Buy Now</button>
+            </div>
+          </div>
+
+          <!-- PRODUCT 9 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="product-card position-relative">
+              <img src="shoppies&tarts.jpg" class="product-image">
+              <div class="wishlist-icon">♡</div>
+              <h6 class="mt-2">Bakery Food Variety</h6>
+              <p>$159</p>
+              <button class="buy-btn">Buy Now</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
